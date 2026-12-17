@@ -4,7 +4,7 @@
 
 # ⚡ Dylan Tran
 
-### S . E . C
+## S . E . C
 
 </div>
 
