@@ -4,7 +4,7 @@
 
 # ⚡ Dylan Tran
 
-### 🛡 Cyber Security | DevOps | DevSecOps | Infrastructure Engineer
+### S . E . C
 
 </div>
 
